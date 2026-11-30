@@ -1,8 +1,8 @@
 <div align="center">
 
-# Justin Serón
+# haw1e / Justin Serón
 
-**Ingeniero en Informática** · `haw1e`
+**Ingeniero en Informática**
 
 #### IA y entorno
 
