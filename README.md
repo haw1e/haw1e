@@ -4,16 +4,12 @@
 
 **Ingeniero en Informática** · `haw1e`
 
-<br />
-
 #### IA y entorno
 
 ![Claude](https://img.shields.io/badge/Claude-21262d?style=flat-square&logo=anthropic&logoColor=D97757)
 ![Antigravity](https://img.shields.io/badge/Antigravity-21262d?style=flat-square&logo=google&logoColor=4285F4)
 ![VS Code](https://img.shields.io/badge/VS%20Code-21262d?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
 ![Git](https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=F05032)
-
-<br />
 
 #### Stack en proyectos
 
